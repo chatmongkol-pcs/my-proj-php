@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# Uploads
+upload/
+
+# Logs
+*.log
+
+# XAMPP
+.DS_Store
+Thumbs.db
